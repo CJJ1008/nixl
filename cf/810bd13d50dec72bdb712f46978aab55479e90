@@ -1,0 +1,21 @@
+benchmark/kvbench/test/inference_workload_matgen.py
+  s_d5975769b378d0::t_594ac25332bbee 55,292,303-304,346,367,622,658-663,731-736
+benchmark/kvbench/test/test_inference_workload_matgen.py
+  s_d5975769b378d0::t_5c62a507ac030f 42-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "cf810bd13d50dec72bdb712f46978aab55479e90",
+  "prompts": {},
+  "sessions": {
+    "s_d5975769b378d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c649-ebcb-7281-b6a5-d1f827d7ce1f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "cjj <cjj@MacBook-Pro.local>"
+    }
+  }
+}
